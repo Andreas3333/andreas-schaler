@@ -1,7 +1,7 @@
 site_name: About Me
 site_description: bio portfolio
 docs_dir: bio-portfolio
-site_url: "https://andreas3333.github.io/andreas-schaler/"
+site_url: "https://about.andreasschaler.com/"
 site_dir: public
 dev_addr: "127.0.0.1:8000"
 
